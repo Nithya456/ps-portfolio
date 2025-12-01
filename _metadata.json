@@ -1,0 +1,46 @@
+{
+  "hash": "dea386a1",
+  "configHash": "08d9d660",
+  "lockfileHash": "70921f44",
+  "browserHash": "89cdd345",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "5154255c",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "6750ec01",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "36df45ef",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "e1c51ef7",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "7d2d90cd",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-MOBP6DGC": {
+      "file": "chunk-MOBP6DGC.js"
+    },
+    "chunk-FPIAUHXR": {
+      "file": "chunk-FPIAUHXR.js"
+    }
+  }
+}
